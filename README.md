@@ -1,7 +1,9 @@
 # Homebrew tap for Peroun
 
 ```sh
-brew install --cask mrarnon/tap/peroun
+brew tap mrarnon/tap
+brew trust mrarnon/tap
+brew install --cask peroun
 ```
 
 Peroun is not signed yet, so macOS blocks the first launch. Open it once from System Settings >
