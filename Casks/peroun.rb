@@ -1,9 +1,9 @@
 cask "peroun" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "3e2909e46834bdfadf7d73d250c68ceb98c83ca5ca49180b67c061a38b117529",
-         intel: "14aa373448763fa7f7f053a83733b91ebcdf9926d4a42b359d922f9995ac2694"
+  version "0.5.1"
+  sha256 arm:   "0c51d8c34d3fdd172e26c1f78c91a3c65ea31abf07222acf254047818b4630db",
+         intel: "ce84010b65d695f3b548588d7a2d893fdf7a11e607ecb1a4b0ac939e1356063c"
 
   url "https://github.com/MrArnon/peroun/releases/download/v#{version}/Peroun_#{version}_#{arch}.dmg"
   name "Peroun"
